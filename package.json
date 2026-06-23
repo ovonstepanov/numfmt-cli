@@ -1,0 +1,17 @@
+{
+  "name": "numfmt-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Locale-independent number formatter CLI.",
+  "author": "ovonstepanov",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/format.ts && node --experimental-strip-types --check src/numfmt.ts",
+    "test": "node --experimental-strip-types --test tests/format.test.ts tests/numfmt.test.ts",
+    "numfmt": "node --experimental-strip-types src/numfmt.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
